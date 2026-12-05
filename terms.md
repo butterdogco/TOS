@@ -14,18 +14,12 @@ The company of ButterDogCo is not allowed to change these terms of service witho
 
 If a user who has agreed to the terms, and is therefore obligated to follow them, breaks said terms, the company reserves the right to:
 
-1) Remove or restrict access to users from any products or services without notice
+1) Remove or restrict access to users to any of the products or the services without notice
 2) Contact the appropriate authorities in the event that the consequences directly or indirectly lead to serious damages to the company that could result in
-    1) a takedown, whether complete or partial, of the services provided by the company.
-    2) legal consequences for the developers
-
-If at any moment a user lies about their usage intentions, their criminal record, the legality of their possession of company products, or any other item deemed a breach of contract either by the wording of these terms, by the law, or as otherwise determined by the administrators, the company has the right to suspend or terminate their account and refuse any and all current or future use of the products (or any portion thereof). If at any moment, there are multiple competing terms, for example, these terms and the implied terms of a distributed product, the specific terms in this document are the ones which take superiority. To the extent local law (The laws, regulations, and arbitrations of the state of Oregon) conflicts with these terms, local law will always take superiority over the terms in this document, as detailed in the [Governing Law](##Governing-Law) section of this document.
-
-In the event that a user, having agreed to these terms, breaks any one of them, the following rules will be put into force:
-1) The company reserves the right to remove or restrict access to users from any products or services provided by the company, as detailed in the [Terms of Use](##Terms-of-Use) section
-2) The company reserves the right to contact the appropriate authorities in the event that the consequences directly or indirectly lead to serious damages that could result in
     1) A take-down, whether complete or partial, of the services provided by the company
     2) Legal action against the company, its employees, or its services
+
+If at any moment a user lies about their usage intentions, their criminal record, the legality of their possession of company products, or any other item deemed a breach of contract either by the wording of these terms, by the law, or as otherwise determined by the administrators, the company has the right to suspend or terminate their account and refuse any and all current or future use of the products (or any portion thereof). If at any moment, there are multiple competing terms, for example, these terms and the implied terms of a distributed product, the specific terms in this document are the ones which take superiority. To the extent local law (The laws, regulations, and arbitrations of the state of Oregon) conflicts with these terms, local law will always take superiority over the terms in this document, as detailed in the [Governing Law](##Governing-Law) section of this document.
 
 In the event of any conflict between these Terms and the Privacy Policy supplied by the company, the Privacy Policy takes superiority in matters relating to user privacy and user data.
 
