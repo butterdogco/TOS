@@ -54,7 +54,7 @@ By using any services provided by the company, in addition to the rules listed a
 
 In addition to the rules expressed in the introduction, users are prohibited from the following actions
 
-1) Tricking, or misleading the company, the employees, and other users, especially in any attempt to learn sensitive account information such as user passwords.
+1) Tricking, defrauding, or misleading the company, the employees, and other users, especially in any attempt to learn sensitive account information such as user passwords.
 2) Using any information obtained from the Site in order to harass, abuse, or harm another person.
 3) Making improper use of provided support services or submitting false reports of abuse or misconduct, as detailed in the [User Feedback And Submissions](##User Feedback And Submissions) section of this document.
 4) Attempted or successful impersonation of a user or person, or use of the username of another user.
