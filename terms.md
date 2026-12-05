@@ -28,7 +28,7 @@ In the event of any conflict between these Terms and the Privacy Policy supplied
 By using any services provided by the company, in addition to the rules listed above, users also agree to the following terms:
 
 1) It is prohibited to use the services provided by the company to access illegal content (as defined by applicable laws), such as
-    1) Pornography or erotica sites when underage (under 18, or lower as defined by applicable law)
+    1) Pornography or erotica sites when underage (under 18, or as otherwise defined by applicable law)
     2) Narcotics trade websites, including pharmacies
     3) Arms trading websites
 2) It is prohibited to use the services of the company to plan or act out acts of terror, including but not limited to,
@@ -58,7 +58,7 @@ In addition to the rules expressed in the introduction, users are prohibited fro
 2) Using any information obtained from the Site in order to harass, abuse, or harm another person.
 3) Making improper use of provided support services or submitting false reports of abuse or misconduct, as detailed in the [User Feedback And Submissions](##User Feedback And Submissions) section of this document.
 4) Attempted or successful impersonation of a user or person, or use of the username of another user.
-5) Using the services provided by the company for any illegal or unauthorized purpose, including collecting usernames and/or email addresses of users by electronic or other means for the purpose of sending unsolicited email, creating user accounts by automated means or under false pretenses, or accessing content not allowed under applicable law, such as pornography while under age of 18, or lower as defined by applicable law.
+5) Using the services provided by the company for any illegal or unauthorized purpose, including collecting usernames and/or email addresses of users by electronic or other means for the purpose of sending unsolicited email, creating user accounts by automated means or under false pretenses, or accessing content not allowed under applicable law, such as pornography while under age of 18, or as otherwise defined by applicable law.
 6) Interfering with the proper working of the services provided by the company.
 
 ## Intellectual Property Rights
