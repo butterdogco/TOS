@@ -94,11 +94,11 @@ Therefore, any modified contribution that has had a core part modified is no lon
 
 ## User Feedback And Submissions
 
-The company may, at times, provide channels for clients to submit feedback regarding a provided service. Users agree that their feedback is related to the company or its services, is entirely truthful, and is constructive criticism aimed not not to defame the company, its employees, or its services, but rather to provide suggestions on changes the company could make. Examples of this include:
+The company may, at times, provide channels for clients to submit feedback regarding a provided service. Users agree that their feedback is related to the company or its services, is entirely truthful, and is constructive criticism aimed not to defame the company, its employees, or its services, but rather to provide suggestions on changes the company could make. Examples of what is considered proper or improper:
 
-1) A client stating "the service I was using closed abruptly, fix this immediately you stupid developers", is considered improper use due to the use of defamatory language.
-2) A client stating "the thing is broken", is considered proper use, although it may be disregarded to due the vagueness.
-3) A client stating "my smartphone created by another distributor broke, please fix", is considered improper use due to it being unrelated to the company.
+1) A client stating "the service I was using closed abruptly, fix this immediately you stupid developers," is considered improper use due to the use of defamatory language.
+2) A client stating "the thing is broken," is considered proper use, although it may be disregarded to due the vagueness.
+3) A client stating "my smartphone created by another distributor broke, please fix," is considered improper use due to it being unrelated to the company.
 
 Repeated misuse of feedback channels may be interpreted as "Interfering with the proper working of the services provided by the company" per the [Code of Conduct](##Code-of-Conduct) section and result in a loss of access to any and all applicable services and products.
 
