@@ -2,17 +2,17 @@
 
 ## Introduction
 
-This document outlines the terms and conditions for the use of all products provided by ButterDogCo and its CEO, herein referred to as "The Company", "The Provider", or "The Distributor." The members of the ButterDogCo GitHub organization, administrators of the ButterDogCo Discord Server, are referred to as "The Employees", "The Developers", or "The Administrators." The services provided by the provider, such as "Da Hub", are referred to as "The Products" or "The Services". The persons who use this service are collectively referred to as "The Customers", "The Users", or "The Clients".
+This document outlines the terms and conditions for the use of all products provided by ButterDogCo and its CEO, herein referred to as "The Company," "The Provider," or "The Distributor." The members of the ButterDogCo GitHub organization, administrators of the ButterDogCo Discord Server, are referred to as "The Employees," "The Developers," or "The Administrators." The services provided by the provider, such as "Da Hub" are referred to as "The Products" or "The Services". The persons who use this service are collectively referred to as "The Customers", "The Users", or "The Clients."
 
 For these terms to be in effect, the service must include a link to this document, which is located at <https://github.com/butterdogco/TOS/blob/main/terms.md>, or a publishing of it (e.g., <https://butterdogco.com/terms>). Other publications of the terms may not always reflect the latest updates, so the user is encouraged to review the document linked previously, where it acts as the authoritative set of terms.
 
-This document is a legally binding agreement between you—the user—and the company; by agreeing to the terms outlined below, the user agrees to be bound by the rules of and regulations of these Terms of Service.
+This document is a legally binding agreement between the user (you) and the company; by agreeing to the terms outlined below, the user agrees to be bound by the rules of and regulations of these Terms of Service.
 
-Under these terms, the user forfeits the right to sue, defame, or otherwise engage — both legally and socially (e.g., a direct-message to the employees) — the company regarding topics mentioned in the terms outlined below. Attempts to intentionally mislead others about the services provided by the company in a way that places the company and its employees at risk are also prohibited.
+Under these terms, the user forfeits the right to sue, defame, or otherwise engage — both legally and socially (e.g., a direct-message to the employees) — the company regarding topics mentioned in the terms outlined below in an intrusive or otherwise unsolicited manner or intent. Attempts to intentionally mislead others about the services provided by the company in a way that places the company and its employees at risk are also prohibited.
 
-The company of ButterDogCo is not allowed to change these terms of service without alerting the user base. The company must give 10-days of leeway before all users who did not fully agree to all terms are barred from using any services provided by the company until further notice.
+The company of ButterDogCo is not allowed to change these terms of service without alerting the user base. The company must give 10 days of leeway before all users who did not fully agree to all terms are barred from using any services provided by the company until further notice.
 
-If a user who has agreed to the terms, and is therefore obligated to follow them, breaks said terms, the company reserves the right to:
+If a user who has agreed to the terms and is therefore obligated to follow them breaks said terms, the company reserves the right to:
 
 1) Remove or restrict access to users to any of the products or the services without notice
 2) Contact the appropriate authorities in the event that the consequences directly or indirectly lead to serious damages to the company that could result in
@@ -42,8 +42,8 @@ By using any services provided by the company, in addition to the rules listed a
         1) Spamming
         2) DDoS (Distributed Denial-of-Service) attacks
         3) Phishing
-3) The services of the company are a privilege, not a right. The company and its employees have the right to remove access to the provided products at any time. In such cases, the company is not obligated to provide prior notice or an explanation, as detailed in the [Limitations of Liability](##Limitations-of-Liability) section.
-4) If, for any reason, a user's account has been removed by the company, they are not allowed to register a new account under under their name, a fake or borrowed name, or the name of a third party, regardless of if the user is acting on behalf of the third party. In addition to account termination and suspension, the company reserves the right to to take appropriate legal action, including pursuit of civil, criminal, and injunctive redress without limitation. 
+3) The services of the company are a privilege, not a right. The company or its employees have the right to remove access to the provided products at any time. In such cases, the company is not obligated to provide prior notice or an explanation, as detailed in the [Limitations of Liability](##Limitations-of-Liability) section.
+4) If, for any reason, a user's account has been removed by the company, they are not allowed to register a new account under under their name, a fake or borrowed name, or the name of a third party, regardless of if the user is acting on behalf of the third party. In addition to account termination and suspension, the company reserves the right to to take appropriate legal action, including pursuit of civil, criminal, or injunctive redress without limitation. 
 5) The company is not liable for any defamation made by its customers. Customers are entirely responsible for representing themselves in legal cases against a third party that they have defamed or otherwise made a bad comment against.
 6) The company is not liable or responsible for any damages, whether physical or psychological, that may occur or arise while using the provided services. Users are expected to consult their medical professionals before utilizing the company's products, regardless of whether or not such disclaimers exist on those products.
 7) The company is not liable or responsible for any disciplinary action taken against its customers for using the services it provides. If legal action is mandated, the company will not provide legal help for convicted users and, if necessary, will fight against the user in the name of self-preservation.
@@ -54,16 +54,16 @@ By using any services provided by the company, in addition to the rules listed a
 
 In addition to the rules expressed in the introduction, users are prohibited from the following actions
 
-1) Tricking, defrauding, or misleading the company, the employees, and other users, especially in any attempt to learn sensitive account information such as user passwords.
-2) Using any information obtained from the Site in order to harass, abuse, or harm another person.
-3) Making improper use of provided support services or submitting false reports of abuse or misconduct, as detailed in the [User Feedback And Submissions](##User Feedback And Submissions) section of this document.
+1) Tricking, defaming, or misleading the company, the employees, or other users, especially in any attempt to learn sensitive account information such as user passwords.
+2) Using any information obtained using services or products provided by the company in order to harass, abuse, or harm another person.
+3) Making improper use of provided support services or submitting false reports of abuse or misconduct, as detailed in the [User Feedback And Submissions](##User-Feedback-And-Submissions) section of this document.
 4) Attempted or successful impersonation of a user or person, or use of the username of another user.
 5) Using the services provided by the company for any illegal or unauthorized purpose, including collecting usernames and/or email addresses of users by electronic or other means for the purpose of sending unsolicited email, creating user accounts by automated means or under false pretenses, or accessing content not allowed under applicable law, such as pornography while under age of 18, or as otherwise defined by applicable law.
 6) Interfering with the proper working of the services provided by the company.
 
 ## Intellectual Property Rights
 
-Unless otherwise indicated, the company is the sole owner and manager of all provided services and products, including all source code, databases, functionality, software, website designs, audio, video, text, photographs, and graphics (herein referred to as "The Content"), as well as any trademarks, service marks, and logos contained therein (herein referred to as "The Marks"). Unless otherwise indicated through these terms and only these terms, no part of the products, content, or marks provided by the company may be copied, reproduced, aggregated, republished, uploaded, posted, publicly displayed, encoded, translated, transmitted, distributed, sold, licensed, or otherwise exploited for any commercial purpose whatsoever, without prior written permission from the company. Furthermore, it is prohibited to utilize access to provided services to compete with the company in any form, regardless of whether or not any money is involved.
+Unless otherwise indicated, the company is the sole owner and manager of all provided services and products, including all source code, databases, functionality, software, website designs, audio, video, text, photographs, and graphics (herein referred to as "The Content"), as well as any trademarks, service marks, and logos contained therein (herein referred to as "The Marks"). Unless otherwise indicated through these Terms and only these Terms, no part of the products, content, or marks provided by the company may be copied, reproduced, aggregated, republished, uploaded, posted, publicly displayed, encoded, translated, transmitted, distributed, sold, licensed, or otherwise exploited for any commercial purpose whatsoever, without prior written permission from the company. Furthermore, it is prohibited to utilize access to provided services to compete with the company in any form, regardless of whether or not any money is involved.
 
 If, for any reason, a user loses access to the primary source of distribution for the company's services, they are obligated to delete any and all private and personal backups to those services. That is, local downloads and copies that exist for the sole purpose of accessing provided content when the primary source of distribution is experiencing difficulties.
 
@@ -100,9 +100,11 @@ The company may, at times, provide channels for clients to submit feedback regar
 2) A client stating "the thing is broken", is considered proper use, although it may be disregarded to due the vagueness.
 3) A client stating "my smartphone created by another distributor broke, please fix", is considered improper use due to it being unrelated to the company.
 
+Repeated misuse of feedback channels may be interpreted as "Interfering with the proper working of the services provided by the company" per the [Code of Conduct](##Code-of-Conduct) section and result in a loss of access to any and all applicable services and products.
+
 ## Updates
 
-The company may, at any time, update or modify the provided services, content, or marks. The company is obligated to provide a 10-day notice to the user base before said changes are in effect, unless the changes are considered minor, in which case the company is not obligated to provide any notice. The company may send notifications of updates through one or multiple of the following methods:
+The company may, at any time, update or modify the provided services, content, or marks. The company is obligated to provide a 10 day notice to the user base before said changes are in effect. Unless the changes are considered minor, in which case the company is not obligated to provide any notice. The company may send notifications of updates through one or multiple of the following methods:
 1) A news post on the company's website
 2) An announcement message in the Discord server
 3) A message sent to the email address associated with the user's account
